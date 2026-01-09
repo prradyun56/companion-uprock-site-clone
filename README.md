@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Companion Site Clone
 
-## Getting Started
+A high-fidelity frontend clone of the "Companion" product website. This project replicates the smooth animations, responsive layout, and interactive UI of the original design using modern web technologies.
 
-First, run the development server:
+## 🚀 Live Demo
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+**(https://companion-uprock-site-clone.vercel.app)**
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+* **Framework:** [Next.js 14](https://nextjs.org/) (App Router)
+* **Language:** TypeScript
+* **Styling:** Tailwind CSS
+* **Animations:** Framer Motion
+* **Deployment:** Vercel
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## ✨ Key Features
 
-## Learn More
+* **Smooth Scroll Navigation:** Custom-built smooth scrolling engine for cinematic section transitions.
+* **Interactive "How it Works" Section:** A scroll-triggered storytelling animation that syncs phone screen UI with user scroll progress.
+* **Glassmorphism Navbar:** A dynamic, translucent navigation bar that reacts to mouse position and scroll state.
+* **Responsive Design:** Fully optimized layouts for both desktop and mobile devices.
+* **Performance:** Optimized image loading and component rendering using Next.js best practices.
 
-To learn more about Next.js, take a look at the following resources:
+## 📦 How to Run Locally
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1.  **Clone the repository:**
+    ```bash
+    git clone [https://github.com/YOUR_USERNAME/companion-site-clone.git](https://github.com/YOUR_USERNAME/companion-site-clone.git)
+    cd companion-site-clone
+    ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    # or
+    yarn install
+    ```
 
-## Deploy on Vercel
+3.  **Run the development server:**
+    ```bash
+    npm run dev
+    # or
+    yarn dev
+    ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+4.  Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📂 Project Structure
+
+* `app/`: Main application routes and layout.
+* `components/sections/`: Individual page sections (Hero, HowItWorks, Specifications, etc.).
+* `components/layout/`: Global layout components like the Navbar.
+* `public/`: Static assets and images.
+
+---
+*Built as a submission for the Uprock frontend challenge.*
